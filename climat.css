@@ -1,0 +1,188 @@
+/* ISOLATION STRICTE GÉNÉRATION CLIMAT x HALLE AUX GRAINS */
+#gc-climat-root {
+  --hg-olive: #647451;
+  --hg-olive-dark: #4f5c3f;
+  --gc-teal: #00a5a8;
+  --gc-teal-dark: #008689;
+  --gc-ink: #111111;
+  --gc-text: #333333;
+  --gc-muted: #666666;
+  --gc-border: #e2e5e3;
+  --gc-soft: #f7f8f7;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: var(--gc-text);
+  line-height: 1.5;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10px 0 30px 0;
+  box-sizing: border-box;
+}
+#gc-climat-root *, #gc-climat-root *::before, #gc-climat-root *::after,
+#gc-climat-modal-bg *, #gc-climat-modal-bg *::before, #gc-climat-modal-bg *::after {
+  box-sizing: border-box;
+}
+#gc-climat-root h1, #gc-climat-root h2, #gc-climat-root p { margin: 0; }
+
+#gc-climat-root .gc-header {
+  text-align: center;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--gc-border);
+}
+#gc-climat-root .gc-kicker {
+  font-size: 12px; font-weight: 800; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--hg-olive); margin-bottom: 6px;
+}
+#gc-climat-root .gc-title {
+  font-size: clamp(22px, 3vw, 30px); font-weight: 800;
+  text-transform: uppercase; letter-spacing: 1px; color: var(--gc-teal);
+}
+#gc-climat-root .gc-theme {
+  margin-top: 6px; font-size: 16px; font-style: italic; font-weight: 700;
+  letter-spacing: 1.2px; text-transform: uppercase; color: var(--gc-ink);
+}
+
+/* COUP DE PROJECTEUR */
+#gc-climat-root .gc-spotlight {
+  display: grid; grid-template-columns: 185px 1fr; gap: 24px; align-items: center;
+  background: var(--gc-soft); border-left: 5px solid var(--gc-teal);
+  padding: 22px; margin-bottom: 26px;
+}
+#gc-climat-root .gc-spot-poster {
+  width: 100%; aspect-ratio: 2 / 3; object-fit: cover; display: block;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+#gc-climat-root .gc-spot-label {
+  font-size: 11px; font-weight: 800; letter-spacing: 1.5px;
+  text-transform: uppercase; color: var(--gc-teal); margin-bottom: 6px;
+}
+#gc-climat-root .gc-spot-title {
+  font-size: 20px; font-weight: 800; text-transform: uppercase;
+  color: var(--gc-ink); line-height: 1.2; margin-bottom: 6px;
+}
+#gc-climat-root .gc-spot-meta { font-size: 13px; color: var(--gc-muted); font-weight: 600; margin-bottom: 10px; }
+#gc-climat-root .gc-spot-desc {
+  font-size: 13.5px; color: var(--gc-text); margin-bottom: 16px;
+  display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
+}
+#gc-climat-root .gc-spot-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* BOUTONS RECTANGULAIRES */
+.gc-btn-hg {
+  display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px;
+  font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px;
+  text-decoration: none !important; cursor: pointer; border: 1.5px solid #111111;
+  background: transparent; color: #111111; transition: all 0.18s;
+}
+.gc-btn-hg:hover { background: #111111; color: #ffffff; }
+.gc-btn-hg.primary { background: #647451; border-color: #647451; color: #ffffff; }
+.gc-btn-hg.primary:hover { background: #4f5c3f; border-color: #4f5c3f; }
+.gc-btn-hg.teal { background: #00a5a8; border-color: #00a5a8; color: #ffffff; }
+.gc-btn-hg.teal:hover { background: #008689; border-color: #008689; }
+
+/* FILTRES & RECHERCHE */
+#gc-climat-root .gc-controls { display: flex; flex-direction: column; gap: 12px; margin-bottom: 22px; }
+#gc-climat-root .gc-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+#gc-climat-root .gc-tab {
+  padding: 7px 14px; font-size: 11.5px; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.6px; background: #ffffff; border: 1.5px solid var(--gc-border);
+  color: var(--gc-ink); cursor: pointer; transition: all 0.15s;
+}
+#gc-climat-root .gc-tab:hover { border-color: var(--gc-teal); color: var(--gc-teal); }
+#gc-climat-root .gc-tab.active { background: var(--gc-teal); border-color: var(--gc-teal); color: #ffffff; }
+#gc-climat-root .gc-search-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+#gc-climat-root .gc-search-row input {
+  width: 100%; max-width: 380px; padding: 9px 14px;
+  border: 1.5px solid var(--gc-border); font-size: 13px; outline: none; background: #ffffff;
+}
+#gc-climat-root .gc-search-row input:focus { border-color: var(--gc-teal); }
+
+/* SECTIONS & GRILLE */
+#gc-climat-root .gc-sec-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  border-bottom: 2px solid var(--gc-teal); padding-bottom: 6px; margin: 26px 0 16px 0;
+}
+#gc-climat-root .gc-sec-title {
+  font-size: 16px; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.8px; color: var(--gc-ink);
+}
+#gc-climat-root .gc-sec-count { font-size: 12px; color: var(--gc-muted); font-weight: 700; }
+
+#gc-climat-root .gc-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 18px;
+}
+#gc-climat-root .gc-tile { cursor: pointer; display: flex; flex-direction: column; transition: transform 0.2s ease; }
+#gc-climat-root .gc-tile:hover { transform: translateY(-4px); }
+#gc-climat-root .gc-tile-visual {
+  position: relative; width: 100%; aspect-ratio: 2 / 3;
+  background: var(--gc-soft); border: 1px solid var(--gc-border); overflow: hidden;
+}
+#gc-climat-root .gc-tile-visual img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.gc-tile-typo {
+  width: 100%; height: 100%; padding: 16px 12px; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center; color: #ffffff; background: #00a5a8;
+}
+.gc-tile-typo.olive { background: #647451; }
+.gc-tile-typo-cat {
+  font-size: 10px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;
+  opacity: 0.9; margin-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.45); padding-bottom: 4px;
+}
+.gc-tile-typo-title { font-size: 13px; font-weight: 800; text-transform: uppercase; line-height: 1.25; margin-bottom: 8px; }
+.gc-tile-typo-author { font-size: 11px; opacity: 0.92; font-style: italic; }
+
+#gc-climat-root .gc-tile-hover {
+  position: absolute; inset: 0; background: rgba(17, 17, 17, 0.85); color: #ffffff;
+  padding: 14px; display: flex; flex-direction: column; justify-content: space-between;
+  opacity: 0; transition: opacity 0.2s ease;
+}
+#gc-climat-root .gc-tile:hover .gc-tile-hover { opacity: 1; }
+#gc-climat-root .gc-tile-hover p {
+  font-size: 11.5px; line-height: 1.4;
+  display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden;
+}
+#gc-climat-root .gc-tile-hover span {
+  font-size: 11px; font-weight: 800; text-transform: uppercase; color: var(--gc-teal);
+}
+#gc-climat-root .gc-tile-badge {
+  position: absolute; top: 0; left: 0; background: var(--hg-olive); color: #ffffff;
+  font-size: 9.5px; font-weight: 800; text-transform: uppercase; padding: 3px 8px;
+}
+#gc-climat-root .gc-tile-badge.dvd { background: var(--gc-ink); }
+#gc-climat-root .gc-tile-info { padding-top: 8px; }
+#gc-climat-root .gc-tile-title {
+  font-size: 12.5px; font-weight: 800; color: var(--gc-ink); line-height: 1.25;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 2px;
+}
+#gc-climat-root .gc-tile-author { font-size: 11px; color: var(--gc-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* MODALE (montée sur document.body) */
+#gc-climat-modal-bg {
+  position: fixed; inset: 0; background: rgba(17, 17, 17, 0.75); z-index: 999999;
+  display: none; align-items: center; justify-content: center; padding: 18px;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+#gc-climat-modal-bg.open { display: flex; }
+#gc-climat-modal-bg .gc-modal {
+  background: #ffffff; border-top: 6px solid #00a5a8; max-width: 720px; width: 100%;
+  max-height: 90vh; overflow-y: auto; padding: 26px; position: relative;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35); color: #333333;
+}
+#gc-climat-modal-bg .gc-modal-close {
+  position: absolute; top: 12px; right: 12px; background: #f7f8f7; border: 1px solid #e2e5e3;
+  width: 32px; height: 32px; cursor: pointer; font-weight: 800; font-size: 15px;
+}
+#gc-climat-modal-bg .gc-modal-grid { display: grid; grid-template-columns: 180px 1fr; gap: 22px; }
+#gc-climat-modal-bg .gc-modal-cover { width: 100%; aspect-ratio: 2 / 3; overflow: hidden; border: 1px solid #e2e5e3; }
+#gc-climat-modal-bg .gc-modal-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#gc-climat-modal-bg .gc-modal-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px 0; }
+#gc-climat-modal-bg .gc-chip { font-size: 11px; font-weight: 700; background: #f7f8f7; border: 1px solid #e2e5e3; padding: 3px 9px; color: #111111; }
+#gc-climat-modal-bg .gc-modal-resume { font-size: 13.5px; color: #333333; line-height: 1.6; margin-bottom: 18px; }
+
+@media (max-width: 640px) {
+  #gc-climat-root .gc-spotlight { grid-template-columns: 1fr; }
+  #gc-climat-root .gc-spot-poster { max-width: 160px; margin: 0 auto; }
+  #gc-climat-root .gc-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+  #gc-climat-modal-bg .gc-modal-grid { grid-template-columns: 1fr; }
+  #gc-climat-modal-bg .gc-modal-cover { max-width: 150px; }
+}
